@@ -46,7 +46,7 @@ NameForge is an interactive web application that uses advanced AI models to gene
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/casaislabs/NameForge.git
+git clone https://github.com/casaisdev/NameForge.git
 cd NameForge
 ```
 
@@ -119,7 +119,7 @@ NameForge comes configured with **sharing enabled** by default, which means:
 
 ```python
 # In a Colab cell
-!git clone https://github.com/casaislabs/NameForge.git
+!git clone https://github.com/casaisdev/NameForge.git
 %cd NameForge
 !pip install -r requirements.txt
 
